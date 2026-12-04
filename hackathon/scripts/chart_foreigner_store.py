@@ -8,7 +8,7 @@ a.barh([i+0.2 for i in y],f['낮_외출인원'],0.4,color='#257de0',label='낮 1
 a.barh([i-0.2 for i in y],f['밤_외출인원'].clip(lower=0),0.4,color='#f47230',label='밤 21~23시')
 a.set_yticks(list(y)); a.set_yticklabels(f['행정동'])
 for i,(d,n) in enumerate(zip(f['낮_외출인원'],f['밤_외출인원'])): a.text(max(n,0)+60,i-0.2,f'{n/d:.0%}',va='center',fontsize=9,color='#f47230')
-a.set_title('외국인 관광객은 밤이 되면 숙소로 돌아간다\n(단기체류 외국인 중 새벽 4시 대비 밖에 나와 있는 인원, 2026년 7월)',fontsize=11,loc='left')
+a.set_title('외국인이 낮에 몰리는 동, 밤 21~23시에는 얼마나 남나\n(새벽 4시 대비 초과 인원. 소공동 숙박객은 밤에 옆 명동으로 이동함, 2026년 7월)',fontsize=11,loc='left')
 a.legend(frameon=False,loc='lower right'); a.spines[['top','right']].set_visible(False); a.set_xlabel('명(일평균)')
 k=pd.DataFrame({'업종':['호프·간이주점','커피·음료','일식','편의점','분식','패스트푸드','한식','양식','중식','제과점'],
  '순증':[-1084,-665,-608,-344,-299,-253,-243,-187,-149,5]}).iloc[::-1]
