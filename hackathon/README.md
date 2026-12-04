@@ -1,5 +1,6 @@
 # 2026 서울 야간경제 해커톤 (Dopamine Seoul 24) 준비 자료
 
+- **[PROBLEM_DEFINITION.md](PROBLEM_DEFINITION.md)**: 문제 정의 리서치(이해관계자 5그룹, 문제 15개 점수화, 상위 5개). 핵심: "밤 수요가 21시 이후 골목으로 이어지지 않는다". 외국인 야간 귀소(OA-14993), 업종 순감(OA-15577) 신규 분석 포함
 - **[TOPIC_PROPOSAL.md](TOPIC_PROPOSAL.md)**: 데이터 기반 주제 우선순위 제안서 (1순위: 주제 01 "애프터쇼 서울")
 - **[DATA_BY_TOPIC.md](DATA_BY_TOPIC.md)**: 대회 데이터 탭의 주제별 구분에 따른 데이터셋 분석과 활용안 검증
 - `data_analysis/`: 데이터셋별 분석 리포트 (개요, 품질, 인사이트, 활용 방안)
