@@ -1,6 +1,14 @@
 # 기획안 마크다운 → 서식 스타일 HTML → A4 PDF(쪽수 확인용)
-import markdown, subprocess, sys, pathlib
-src = pathlib.Path('proposal/FULL_PROPOSAL_DRAFT.md')
+# 사용: python3 scripts/render_proposal.py [입력.md] [--pt 11]
+#   입력 기본값 proposal/FULL_PROPOSAL_DRAFT.md, 출력은 입력과 같은 이름의 .html/.pdf
+#   --pt N: 본문 글꼴 크기(pt)를 바꿔 쪽수만 확인한다(출력은 *_<N>pt.pdf)
+import markdown, subprocess, sys, pathlib, argparse
+ap = argparse.ArgumentParser()
+ap.add_argument('src', nargs='?', default='proposal/FULL_PROPOSAL_DRAFT.md')
+ap.add_argument('--pt', type=float)
+a = ap.parse_args()
+src = pathlib.Path(a.src)
+stem = src.with_suffix('') if a.pt is None else src.with_name(f'{src.stem}_{a.pt:g}pt')
 body = markdown.markdown(src.read_text(), extensions=['tables', 'md_in_html'])
 css = """
 @page{size:A4;margin:16mm 15mm 15mm 15mm}
@@ -21,10 +29,12 @@ img{width:100%;margin:4px 0;break-inside:avoid}
 .src{font-size:7.4pt;color:#555;line-height:1.4}
 hr{border:none;border-top:1px solid #bbb;margin:8px 0}
 """
+if a.pt:
+    css = css.replace('font-size:9.6pt', f'font-size:{a.pt}pt')
 html = f'<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><style>{css}</style></head><body>{body}</body></html>'
-out = pathlib.Path('proposal/FULL_PROPOSAL_DRAFT.html'); out.write_text(html)
+out = stem.with_suffix('.html'); out.write_text(html)
 js = f"""const {{chromium}}=require('playwright');(async()=>{{const b=await chromium.launch();const p=await b.newPage();
 await p.goto('file://{out.resolve()}');await p.waitForTimeout(400);
-await p.pdf({{path:'proposal/FULL_PROPOSAL_DRAFT.pdf',format:'A4',printBackground:true,preferCSSPageSize:true}});await b.close();}})()"""
+await p.pdf({{path:'{stem.with_suffix(".pdf")}',format:'A4',printBackground:true,preferCSSPageSize:true}});await b.close();}})()"""
 subprocess.run(['node', '-e', js], check=True)
-print(subprocess.run(['pdfinfo', 'proposal/FULL_PROPOSAL_DRAFT.pdf'], capture_output=True, text=True).stdout.split('Pages:')[1].split('\n')[0].strip(), 'pages')
+print(subprocess.run(['pdfinfo', str(stem.with_suffix('.pdf'))], capture_output=True, text=True).stdout.split('Pages:')[1].split('\n')[0].strip(), 'pages')
