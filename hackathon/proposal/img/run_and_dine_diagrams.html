@@ -1,0 +1,89 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{word-break:keep-all;font-family:'NanumSquare','NanumGothic',sans-serif;background:#fff;color:#1f2a44;padding:20px}
+.card{width:1500px;border:2px solid #1f2a44;border-radius:14px;padding:28px 32px;margin-bottom:30px;background:#fff}
+h1{font-size:30px;font-weight:800;margin-bottom:4px}
+.sub{font-size:17px;color:#55607a;margin-bottom:22px}
+.row{display:grid;grid-template-columns:340px 1fr 340px 1fr 340px;align-items:center;gap:0}
+.actor{border-radius:12px;padding:20px;text-align:center;min-height:190px;display:flex;flex-direction:column;justify-content:center}
+.actor .t{font-size:24px;font-weight:800;margin-bottom:10px}
+.actor .d{font-size:16px;line-height:1.55}
+.crew{background:#e8f1ff;border:2px solid #3b6fd8}
+.plat{background:#1f2a44;color:#fff;border:2px solid #1f2a44}
+.shop{background:#fff3e3;border:2px solid #e08a1e}
+.arr{padding:0 10px;font-size:15px;line-height:1.5}
+.arr .a{display:flex;align-items:center;gap:6px;margin:6px 0}
+.arr .line{flex:1;height:3px;background:#8a93a8;position:relative}
+.arr .r .line:after{content:'';position:absolute;right:-2px;top:-6px;border-left:12px solid #8a93a8;border-top:7.5px solid transparent;border-bottom:7.5px solid transparent}
+.arr .l .line:before{content:'';position:absolute;left:-2px;top:-6px;border-right:12px solid #8a93a8;border-top:7.5px solid transparent;border-bottom:7.5px solid transparent}
+.arr .lab{font-size:14.5px;color:#33405e;text-align:center}
+.direct{margin:20px 0 0 170px;width:1160px;border:2px dashed #e08a1e;border-radius:12px;padding:12px 18px;text-align:center;font-size:18px;background:#fffaf2}
+.direct b{color:#c06a00}
+.bottom{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:22px}
+.box{border-radius:12px;padding:16px 20px;font-size:16px;line-height:1.6}
+.data{background:#eef7ee;border:2px solid #3f9a4b}
+.out{background:#f3f0fb;border:2px solid #6c56c2}
+.box .t{font-size:19px;font-weight:800;margin-bottom:6px}
+.note{font-size:13.5px;color:#7a8296;margin-top:14px}
+/* flow */
+.flow{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:6px}
+.step{border-radius:12px;border:2px solid #c9cfdc;padding:16px 14px;position:relative;min-height:250px;background:#fafbfd}
+.step .time{display:inline-block;font-size:17px;font-weight:800;color:#fff;background:#1f2a44;border-radius:20px;padding:4px 12px;margin-bottom:10px}
+.step .n{position:absolute;right:14px;top:12px;font-size:30px;font-weight:800;color:#d5dae5}
+.step .t{font-size:21px;font-weight:800;margin-bottom:8px}
+.step .d{font-size:15.5px;line-height:1.6}
+.step.hl{border-color:#e08a1e;background:#fff8ee}
+.step.run{border-color:#3b6fd8;background:#f1f6ff}
+.tl{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:14px;font-size:14.5px;color:#55607a;text-align:center}
+.bar{height:10px;border-radius:5px;margin-top:6px}
+</style></head><body>
+
+<div class="card" id="structure">
+  <h1>Run &amp; Dine 서비스 구조도</h1>
+  <div class="sub">러닝 크루의 짐 거점을 역 보관함에서 골목 호프로 옮겨, 러닝 뒤 저녁 소비를 그 골목에 남긴다</div>
+  <div class="row">
+    <div class="actor crew"><div class="t">러닝 크루 (리더)</div><div class="d">평일 퇴근 후 5~15명<br>노트북 가방·갈아입을 옷<br>19시 집결 → 21시 뒤풀이</div></div>
+    <div class="arr">
+      <div class="a r"><div class="line"></div></div><div class="lab">코스·인원·시간 예약<br>보관료 1인 2,000원(제안)</div>
+      <div class="a l"><div class="line"></div></div><div class="lab">런베이스 추천 · QR 짐 태그<br>보관료 = 골목 쿠폰</div>
+    </div>
+    <div class="actor plat"><div class="t">Run &amp; Dine</div><div class="d">골목 런베이스 추천·예약<br>짐 태그·노쇼 관리<br>쿠폰 정산 · 성과 리포트</div></div>
+    <div class="arr">
+      <div class="a r"><div class="line"></div></div><div class="lab">오늘 짐 수·뒤풀이 인원 알림<br>쿠폰 정산</div>
+      <div class="a l"><div class="line"></div></div><div class="lab">보관 칸·단체석·영업시간 등록<br>(17~21시 한가한 시간에 보관)</div>
+    </div>
+    <div class="actor shop"><div class="t">골목 호프·제휴 가게</div><div class="d">거점 호프 = 런베이스<br>같은 골목 제휴 가게<br>21시 이후 단체 손님</div></div>
+  </div>
+  <div class="direct">현장 &nbsp;|&nbsp; <b>19시</b> 크루가 런베이스에 짐을 맡김 &nbsp;→&nbsp; <b>20시</b> 한강 러닝 &nbsp;→&nbsp; <b>21시</b> 짐 찾고 쿠폰으로 <b>그 골목에서 뒤풀이</b></div>
+  <div class="bottom">
+    <div class="box data"><div class="t">서울 열린데이터 → 거점 선정·시간 설계</div>
+      지하철 시간대별 하차(OA-12921) × 물품보관함 칸(OA-22490·22489)<br>
+      골목상권 점포·호프 수(OA-15577) + 상권 좌표(OA-15560)<br>
+      업종별 시간대 매출(OA-15572) · 펀스테이션 이용(OA-23023)</div>
+    <div class="box out"><div class="t">성과 → 서울시·상인회</div>
+      참여 골목상권의 21~24시 매출을 분기마다 비교(OA-15572)<br>
+      시범 권역: 마포구 망원·합정 골목상권 17곳, 호프 148곳<br>
+      21~24시 호프 연매출 65.3억 원(2025)을 기준선으로 사용</div>
+  </div>
+  <div class="note">수치: 서울 열린데이터광장 OA-15572·OA-15577(2025), 망원·합정역 1km 안 골목상권 팀 자체 분석. 보관료는 팀 제안값.</div>
+</div>
+
+<div class="card" id="flow">
+  <h1>이용 시나리오: 평일 저녁, 망원 한강 러닝 크루 12명</h1>
+  <div class="sub">첫 접점(예약)부터 문제 해결(골목 뒤풀이)까지</div>
+  <div class="flow">
+    <div class="step"><div class="n">1</div><span class="time">18:00</span><div class="t">예약</div><div class="d">퇴근길 크루 리더가 "20시 망원 한강 5km, 12명" 입력.<br>코스 1km 안 골목 런베이스 3곳 추천(남은 보관 칸·단체석).<br>한 곳 예약, 보관료 결제</div></div>
+    <div class="step hl"><div class="n">2</div><span class="time">19:30</span><div class="t">짐 맡김</div><div class="d">역 보관함 대신 골목 호프로.<br>QR 짐 태그를 받고 노트북 가방·옷을 크루 선반에 한 번에 보관.<br>가게는 한가한 시간</div></div>
+    <div class="step run"><div class="n">3</div><span class="time">20:00</span><div class="t">러닝</div><div class="d">한강 망원지구 러닝.<br>대형 칸 찾느라 역·카페를 돌지 않는다.<br>휴대폰·지갑만 들고 뛴다</div></div>
+    <div class="step hl"><div class="n">4</div><span class="time">21:00</span><div class="t">짐 찾기 + 뒤풀이</div><div class="d">런베이스로 돌아와 짐을 찾는다.<br>보관료만큼 쿠폰으로 거점 호프나 같은 골목 제휴 가게에서 뒤풀이</div></div>
+    <div class="step"><div class="n">5</div><span class="time">다음 주</span><div class="t">단골·성과</div><div class="d">'우리 크루 런베이스' 등록, 원클릭 재예약.<br>가게는 월간 방문 리포트, 상인회·서울시는 골목 21~24시 매출 리포트</div></div>
+  </div>
+  <div class="tl">
+    <div>크루 리더 · 앱<div class="bar" style="background:#c9cfdc"></div></div>
+    <div>크루원 · 골목 호프<div class="bar" style="background:#e08a1e"></div></div>
+    <div>크루<div class="bar" style="background:#3b6fd8"></div></div>
+    <div>크루 · 골목 가게<div class="bar" style="background:#e08a1e"></div></div>
+    <div>크루 · 가게 · 서울시<div class="bar" style="background:#c9cfdc"></div></div>
+  </div>
+</div>
+</body></html>
