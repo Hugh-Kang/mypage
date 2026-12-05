@@ -19,7 +19,7 @@
 - **[proposal/FULL_PROPOSAL_DRAFT.md](proposal/FULL_PROPOSAL_DRAFT.md)**: 예선 기획안 서식 1~10장 전체 초안(PDF 미리보기 proposal/FULL_PROPOSAL_DRAFT.pdf, A4 6쪽, 11pt 기준 7쪽 · 크루안 확정, 확장 단계 반영) · 프롬프트: prompts/PROPOSAL_FULL_PROMPT.md · 렌더링: scripts/render_proposal.py · 시장 규모: scripts/an_runhub_market.py
 - **[proposal/TARGET_COMPARISON.md](proposal/TARGET_COMPARISON.md)**: 주 이용 대상 비교(퇴근 후 러닝·저녁 약속 시민 vs 러닝 크루) 장단점·평가 기준별 판단·추천
 - **[proposal/TARGET_FEATURE_SCOPE.md](proposal/TARGET_FEATURE_SCOPE.md)**: 대상별(시민 vs 러닝 크루) 주요 기능 범위의 공통·차이, MVP 목록, 확장 단계
-- **[proposal/REVENUE_MODEL.md](proposal/REVENUE_MODEL.md)**: 수익 모델(수익원 5종, 단위 경제)과 "짐 담보 소비" 검토 → 보관료 보증금(같은 골목 소비 시 0원) 제안 · 프롬프트: prompts/REVENUE_MODEL_PROMPT.md
+- **[proposal/REVENUE_MODEL.md](proposal/REVENUE_MODEL.md)**: 수익 모델(수익원 5종, 단위 경제)과 "짐 담보 소비" 검토 → 팀 결정안(예약 1건 1만 원 → 플랫폼 5천 원 + 가게 5천 원, 가게 몫은 10시간 당일 할인 쿠폰), 참고안: 보관료 보증금 · 프롬프트: prompts/REVENUE_MODEL_PROMPT.md
 - [meetings/2026-12-05_천주용_통화2_정리.md](meetings/2026-12-05_천주용_통화2_정리.md): 천주용 2차 통화 정리(주제 01 확정, 메인 시나리오 러너, 결정·미결 사항, 고도화 우선순위)
 - **[DATA_BY_TOPIC.md](DATA_BY_TOPIC.md)**: 대회 데이터 탭의 주제별 구분에 따른 데이터셋 분석과 활용안 검증
 - `data_analysis/`: 데이터셋별 분석 리포트 (개요, 품질, 인사이트, 활용 방안)
