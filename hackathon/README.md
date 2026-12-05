@@ -8,6 +8,7 @@
 - **[ENCORE_MAP_EVIDENCE.md](ENCORE_MAP_EVIDENCE.md)**: Encore Map 근거 조사. KSPO돔 공연일 12일과 외국인 야간 급증 일치, 공연 뒤 주변 상권 유입은 10% 미만, 자정 전 숙소 지역으로 분산
 - [ENCORE_MAP_PROBLEM_STATEMENT.md](ENCORE_MAP_PROBLEM_STATEMENT.md): Encore Map 문제 정의 최종 정리(문제 진술, 7가지 항목, 검증 과제, 충돌 지점)
 - [ENCORE_MAP_MEETING_BRIEF.md](ENCORE_MAP_MEETING_BRIEF.md): 팀 미팅용 1장 브리프(한 줄 요약, 배경, 문제 정의, 목적 3, 해결방안 예시 3) · 프롬프트: prompts/MEETING_BRIEF_PROMPT.md
+- [meetings/2026-12-05_천주용_주제논의_정리.md](meetings/2026-12-05_천주용_주제논의_정리.md): 천주용과의 주제 논의 정리(아이디어 5개 구조화, 장단점, 문제 정의)
 - **[DATA_BY_TOPIC.md](DATA_BY_TOPIC.md)**: 대회 데이터 탭의 주제별 구분에 따른 데이터셋 분석과 활용안 검증
 - `data_analysis/`: 데이터셋별 분석 리포트 (개요, 품질, 인사이트, 활용 방안)
 
