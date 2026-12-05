@@ -2,6 +2,7 @@
 
 - A안: 서울에서 퇴근 후 러닝이나 저녁 약속을 즐기는 시민(개인 단위)
 - B안: 평일 퇴근 후 함께 달리고 뒤풀이하는 러닝 크루(5~15명, 예약은 크루 리더). 현재 기획안의 주 대상이다.
+- **결정(2026-12-05): B안(러닝 크루) 확정, A안은 확장 단계로 기획안 4-1·6-2·7-1·7-3에 반영**
 - 근거: `RUN_AND_DINE_PROBLEM.md`, `IDEA_B_LUGGAGE_EVIDENCE.md`, `RUN_AND_DINE_SERVICE_REVIEW.md`, `proposal/FULL_PROPOSAL_DRAFT.md`
 
 ## 1. 한눈에 보기

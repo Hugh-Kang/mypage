@@ -16,7 +16,7 @@
 - [RUN_AND_DINE_SERVICE_REVIEW.md](RUN_AND_DINE_SERVICE_REVIEW.md): 서비스 검토(전문가 프레임, 의견 갈림, 약한 가정에 대한 Claude 의견과 결론·기준·확인할 데이터)
 - **[proposal/SEC3_problem_policy.md](proposal/SEC3_problem_policy.md)**: 예선 기획안 3장 초안(3-1 문제와 기존 한계 10줄, 3-2 서울시 정책 연계 표, 출처) · 프롬프트: prompts/PROPOSAL_SEC3_PROMPT.md
 - **[proposal/SEC1_4_5_intro_service_data.md](proposal/SEC1_4_5_intro_service_data.md)**: 한 줄 소개·서비스 요약·대표 이미지(구조도·흐름도 PNG), 4장 서비스 내용(4-1~4-4), 5장 열린데이터 활용 계획 · 프롬프트: prompts/PROPOSAL_SEC1_5_PROMPT.md
-- **[proposal/FULL_PROPOSAL_DRAFT.md](proposal/FULL_PROPOSAL_DRAFT.md)**: 예선 기획안 서식 1~10장 전체 초안(PDF 미리보기 proposal/FULL_PROPOSAL_DRAFT.pdf, A4 6쪽, 11pt 기준 7쪽) · 프롬프트: prompts/PROPOSAL_FULL_PROMPT.md · 렌더링: scripts/render_proposal.py · 시장 규모: scripts/an_runhub_market.py
+- **[proposal/FULL_PROPOSAL_DRAFT.md](proposal/FULL_PROPOSAL_DRAFT.md)**: 예선 기획안 서식 1~10장 전체 초안(PDF 미리보기 proposal/FULL_PROPOSAL_DRAFT.pdf, A4 6쪽, 11pt 기준 7쪽 · 크루안 확정, 확장 단계 반영) · 프롬프트: prompts/PROPOSAL_FULL_PROMPT.md · 렌더링: scripts/render_proposal.py · 시장 규모: scripts/an_runhub_market.py
 - **[proposal/TARGET_COMPARISON.md](proposal/TARGET_COMPARISON.md)**: 주 이용 대상 비교(퇴근 후 러닝·저녁 약속 시민 vs 러닝 크루) 장단점·평가 기준별 판단·추천
 - **[proposal/TARGET_FEATURE_SCOPE.md](proposal/TARGET_FEATURE_SCOPE.md)**: 대상별(시민 vs 러닝 크루) 주요 기능 범위의 공통·차이, MVP 목록, 확장 단계
 - [meetings/2026-12-05_천주용_통화2_정리.md](meetings/2026-12-05_천주용_통화2_정리.md): 천주용 2차 통화 정리(주제 01 확정, 메인 시나리오 러너, 결정·미결 사항, 고도화 우선순위)
