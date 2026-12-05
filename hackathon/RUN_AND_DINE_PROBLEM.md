@@ -83,3 +83,34 @@
   - CU·브랜드는 자기 매장으로 유도한다. 우리는 **독립 골목 가게 네트워크**다.
   - 짐 보관이 미끼고, 실제 수익은 **러닝 뒤 식사·음료**에서 나온다(보관료 없음).
   - 크루 단위 예약(10~20명 짐을 한 번에)을 받는다. 가게 입장에서는 단체 손님이다.
+
+## 6. 부록: 기업의 러너 마케팅 사례 (검색 결과 요약 기준, 원문 대조는 일부만)
+**편의점**
+- CU 러닝 스테이션
+  - 여의도 한강공원 물빛광장 앞 1호점(2026.3)에 물품보관함·탈의실·파우더룸을 갖췄다. 한강 벨트 19개 점포와 제주로 확대 중이다.
+  - 러닝 스테이션 점포의 생수 매출이 전년보다 211.9% 늘었다.
+  - https://en.sedaily.com/finance/2026/03/03/cu-opens-industrys-first-running-station-convenience-store · https://www.inews24.com/view/1945017 · https://biz.newdaily.co.kr/site/data/html/2026/03/04/2026030400170.html · https://news.tf.co.kr/read/economy/2325976.htm · https://www.mt.co.kr/living/2026/07/23/2026072215303794016
+- CU 러닝멤버스(포켓CU와 런데이 연동, 2026.4): 두 달 만에 가입자 2만 명, 누적 6.5만 km. https://www.ddaily.co.kr/page/view/2026032909255942712
+- CU 러닝족용 기능성 아이스크림 '런앤쿨'. https://www.etoday.co.kr/news/view/2595686
+- 이마트24: 스포츠음료로 러닝크루에 음료 1,200개 지원. https://news.tf.co.kr/read/economy/2325976.htm
+
+**브랜드 매장**
+- 뉴발란스 북촌 '런 허브'(2025.3 전환): 무료 짐 보관, 러닝화·의류 대여, 코스 안내, 휴게 공간. https://economist.co.kr/article/view/ecn202510150024 · https://news.bizwatch.co.kr/article/consumer/2026/09/15/0038
+
+**카페**
+- 에반커피(망원한강공원): 러너 최대 20% 할인, 무료 짐 보관, 급수. https://www.esquirekorea.co.kr/article/1902511
+- 워커파크(석촌호수·광교호수공원): 러닝 인증 시 전 메뉴 10% 할인. https://www.harpersbazaar.co.kr/article/1894497
+- mtl 한남: 당일 러닝 기록 인증 시 음료 10% 할인. 성수 러닝 편집숍 카페: 3시간 짐 캐비닛 2,000원. 카페 진정성: 러너 할인과 짐 보관. https://www.elle.co.kr/article/1883783 · https://www.elle.co.kr/article/1889690 · https://www.gqkorea.co.kr/?p=305449
+
+**카드·금융**
+- KB 마라톤 카드(2026.2.23): 스포츠·편의점·병원·약국·OTT, 러닝 플랫폼 러너블 제휴. 이후 JTBC 서울마라톤·도쿄마라톤 참가권 이벤트. https://view.asiae.co.kr/article/2026022311334195053 · https://www.smarttoday.co.kr/ko-kr/articles/103547
+- 카카오 톡디지털카드 '러너스 카드'. https://www.kakaocorp.com/page/detail/11646
+- 하나: 월 누적 달리기 1km당 200하나머니 적립. https://ceoscoredaily.com/page/view/2026081313561028598
+
+**식품**
+- 식품업계가 직접 러닝 대회를 열고 현장에서 제품을 체험시킨다. 일동후디스 '나는 솔로런'은 약 9,000명이 참가했고 에너지젤을 나눠 줬다. https://www.hankyung.com/article/202605117028i · https://www.dailian.co.kr/news/view/1670666
+
+**Run & Dine에 주는 시사점**
+- 짐 보관은 이미 러너 유치 수단으로 쓰인다(CU, 뉴발란스, 에반커피). 수요의 신호이면서 동시에 경쟁이다.
+- 개별 매장 단위라 러너가 한곳에서 찾을 수 없다. 이 빈칸을 네트워크·지도로 채울 수 있다.
+- CU 러닝멤버스 2만 명, 러닝 스테이션 생수 매출 +211.9%는 "러너 = 소비자"를 보여 주는 가장 구체적인 수치다(⑤ 고리 보강).
