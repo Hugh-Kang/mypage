@@ -4,12 +4,19 @@
 # 3) 호프 요일·분기·연령 구조(목요일 7979, 평일 빈 요일, 성수기, 2030 비중)
 # 4) 호프 프랜차이즈 비율·폐업률(비프랜차이즈 골목 가게 지표의 기준선)
 # OA-15572 추정매출-상권 2025, OA-15577 점포-상권 2025, 상권 좌표 EPSG:5181
-import pandas as pd, numpy as np, glob
+# 실행: hackathon/ 에서 `SALES_CSV=... STORE_CSV=... python3 scripts/an_runhub_alley_spread.py`
+#   SALES_CSV: OA-15572 '서울시 상권분석서비스(추정매출-상권)_2025년.csv'(cp949)
+#   STORE_CSV: OA-15577 '서울시 상권분석서비스(점포-상권)_2025년.csv'(cp949)
+#   둘 다 data.seoul.go.kr 파일 내려받기(zip). 원자료는 저장소에 넣지 않는다.
+import os, sys
+import pandas as pd, numpy as np
 from pyproj import Transformer
-S = '/tmp/claude-0/s/973707864860/scratchpad/'
-sa = pd.read_csv(S + 'data/sales/sales2025.csv', encoding='cp949', dtype={'상권_코드': str})
+SALES, STORE = os.environ.get('SALES_CSV'), os.environ.get('STORE_CSV')
+if not (SALES and STORE):
+    sys.exit('SALES_CSV, STORE_CSV 환경변수로 원자료 경로를 지정한다')
+sa = pd.read_csv(SALES, encoding='cp949', dtype={'상권_코드': str})
 sn = pd.read_csv('data_analysis/derived/sales_trdar_night_2025.csv', encoding='utf-8-sig', dtype={'상권_코드': str})
-st = pd.read_csv(glob.glob(S + 'dl/st/*.csv')[0], encoding='cp949', dtype={'trdar_cd': str})
+st = pd.read_csv(STORE, encoding='cp949', dtype={'trdar_cd': str})
 tf = Transformer.from_crs(4326, 5181, always_xy=True)
 codes = set()
 for lat, lon in [(37.5560, 126.9101), (37.5495, 126.9139)]:
@@ -19,7 +26,7 @@ HOF = '호프-간이주점'
 d = sa[sa.상권_코드.isin(codes)]
 s = st[st.trdar_cd.isin(codes)]
 nq = s.stdr_yyqu_cd.nunique()
-print(f'상권 {len(codes)}곳, 매출 분기 {d.기준_년분기_코드.nunique()}개, 점포 분기 {nq}개\n')
+print(f'상권 {len(codes)}곳, 매출 분기 {sorted(d.기준_년분기_코드.unique())}, 점포 분기 {sorted(s.stdr_yyqu_cd.unique())}\n')
 
 # 1) 상권별 호프 분포
 h = d[d.서비스_업종_코드_명 == HOF].groupby(['상권_코드', '상권_코드_명'])['시간대_21~24_매출_금액'].sum() / 1e8
@@ -61,3 +68,24 @@ hs4 = s[s.svc_induty_cd_nm == HOF]
 print(f'[4] 호프 점포 평균 {hs4.stor_co.sum() / nq:.0f}곳, 프랜차이즈 {hs4.frc_stor_co.sum() / nq:.1f}곳'
       f'({hs4.frc_stor_co.sum() / hs4.stor_co.sum() * 100:.1f}%), 분기 폐업 점포 합계 {hs4.clsbiz_stor_co.sum():.0f}곳'
       f'(연간, 분기 평균 점포 대비 {hs4.clsbiz_stor_co.sum() / (hs4.stor_co.sum() / nq) * 100:.1f}%)')
+
+# 5) 호프 점포당 21~24시 매출, 결제 1건당 금액(건수는 결제 건, 사람 수가 아님)
+hk = hd[['당월_매출_금액', '당월_매출_건수', '시간대_21~24_매출_금액', '시간대_건수~24_매출_건수']].sum()
+print(f"[5] 호프 결제 1건당 금액: 하루 전체 {hk.당월_매출_금액 / hk.당월_매출_건수:,.0f}원, "
+      f"21~24시 {hk['시간대_21~24_매출_금액'] / hk['시간대_건수~24_매출_건수']:,.0f}원")
+print(f"    호프 점포 1곳당 21~24시 연매출 {t.호프21_24억.sum() * 1e8 / (hs4.stor_co.sum() / nq) / 1e4:,.0f}만 원")
+
+# 6) 상권별 비프랜차이즈 호프 점포 수(골목 분산 후보: 한 상권에 독립 호프 몇 곳)
+nf = (hs4.groupby('trdar_cd').stor_co.sum() - hs4.groupby('trdar_cd').frc_stor_co.sum()) / nq
+nm = d.drop_duplicates('상권_코드').set_index('상권_코드').상권_코드_명
+o = nf.clip(lower=0).rename('비프랜차이즈호프').round(1).to_frame()  # 일부 분기 프랜차이즈>점포 이상값은 0으로
+o['상권명'] = o.index.map(nm)
+o = o.sort_values('비프랜차이즈호프', ascending=False)
+print('[6] 상권별 비프랜차이즈 호프 점포(분기 평균)')
+print(o.to_string())
+print(f'비프랜차이즈 호프 3곳 이상 상권 {(o.비프랜차이즈호프 >= 3).sum()}곳')
+
+# 저장: 상권별 호프 21~24시 매출·점포·비프랜차이즈 점포
+out = t.merge(o[['비프랜차이즈호프']], left_on='상권_코드', right_index=True, how='outer')
+out['상권_코드_명'] = out.상권_코드_명.fillna(out.상권_코드.map(nm))
+out.to_csv('data_analysis/derived/runhub_alley_spread.csv', index=False, encoding='utf-8-sig')
