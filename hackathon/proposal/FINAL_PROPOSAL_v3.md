@@ -42,8 +42,8 @@
 [근거] 달리기 참여율 4.8%→7.7%(문체부 국민생활체육조사), 여의나루역 러너스테이션 하루 약 384명(서울시)<br>
 [불편] 노트북 가방·옷이 들어갈 지하철 대형 보관함이 망원·자양·당산역은 각 2칸뿐(서울교통공사)<br>
 러너 "성수기엔 지하철 보관함이 꽉 찬다"(언론 인터뷰), 국립고궁박물관 "러닝용품 보관 삼가 달라" 공지(2026.9)<br>
-[결과] 역 보관함은 자정에 닫혀 뒤풀이 전에 역에 들러 짐부터 찾아야 하고, 그 길로 역 근처에서 먹거나 귀가한다<br>
-→ 21~24시에 하루 매출의 44%가 몰리는 골목 호프(망원·합정, 서울시 상권 추정매출)는 러너 손님을 놓친다<br>
+[결과] 짐 맡긴 곳이 뒤풀이 장소가 되기 쉽다: "짐을 맡아 준 호프집에서 뒤풀이하는 건 국룰"(러닝크루 인터뷰, 2023)<br>
+→ 역 보관함은 자정에 닫혀 짐 찾으러 역에 가니, 21~24시 매출 44%인 골목 호프(서울시 상권 매출)는 러너를 놓친다<br>
 [한계] 지하철 보관함: 대형 칸이 적고, 앱 가입·결제 오류로 리뷰 100건 중 92건이 1점<br>
 펀스테이션(역 안 공공 러너 공간): 러닝용 4곳 중 여의나루를 뺀 3곳은 하루 10~24명 이용(2026.3)<br>
 CU 러닝스테이션(보관함 3시간 2,000~4,000원): 한강변 매장 위주라 골목 코스에서 멀고, 소비가 매장에서 끝난다<br>
@@ -201,7 +201,7 @@ CU 러닝스테이션(보관함 3시간 2,000~4,000원): 한강변 매장 위주
 
 <div class="src" markdown="1">
 
-**주요 출처**  달리기 참여율: mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=22201(문체부 2025 국민생활체육조사) · 러너 인터뷰: kukinews.com/article/view/kuk202603040126 · 고궁박물관 공지: insight.co.kr/news/571930, news.tf.co.kr/read/video/2362869.htm · 지하철 보관함 운영시간(05~24시): 또타라커 이용 안내(blog.myezl.com 정리) · 보관함 앱 리뷰: 또타라커 iOS 리뷰 100건(2023.5~2024.7, 팀 수집) · 보관함 이용 후기: blog.naver.com/hhnn_taste/224291345753 · 24시간 활력경제도시: biz.heraldcorp.com/article/10846327, mt.co.kr/policy/2026/08/20/2026082009070830687 · 7979 러닝크루·펀스테이션: mediahub.seoul.go.kr/archives/2010896, kukinews.com/article/view/kuk202608200062, dt.co.kr/article/12096577 · 달빛야장: newdaily.co.kr/site/data/html/2026/09/14/2026091400348.html · 서울 나이트 맵: news.seoul.go.kr/economy/archives/573831 · CU 러닝스테이션: inews24.com/view/1945017, khan.co.kr/article/202603031046001(보관함 요금), newscj.com/news/articleView.html?idxno=3389470(한강 확대) · CU 러닝멤버스: ddaily.co.kr/page/view/2026032909255942712
+**주요 출처**  달리기 참여율: mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=22201(문체부 2025 국민생활체육조사) · 러너 인터뷰: kukinews.com/article/view/kuk202603040126 · 러닝크루 뒤풀이 인터뷰: chosun.com/national/weekend/2023/06/03/O2MB5QWWHVDGPCGHQBXA7KP6MY · 고궁박물관 공지: insight.co.kr/news/571930, news.tf.co.kr/read/video/2362869.htm · 지하철 보관함 운영시간(05~24시): 또타라커 이용 안내(blog.myezl.com 정리) · 보관함 앱 리뷰: 또타라커 iOS 리뷰 100건(2023.5~2024.7, 팀 수집) · 보관함 이용 후기: blog.naver.com/hhnn_taste/224291345753 · 24시간 활력경제도시: biz.heraldcorp.com/article/10846327, mt.co.kr/policy/2026/08/20/2026082009070830687 · 7979 러닝크루·펀스테이션: mediahub.seoul.go.kr/archives/2010896, kukinews.com/article/view/kuk202608200062, dt.co.kr/article/12096577 · 달빛야장: newdaily.co.kr/site/data/html/2026/09/14/2026091400348.html · 서울 나이트 맵: news.seoul.go.kr/economy/archives/573831 · CU 러닝스테이션: inews24.com/view/1945017, khan.co.kr/article/202603031046001(보관함 요금), newscj.com/news/articleView.html?idxno=3389470(한강 확대) · CU 러닝멤버스: ddaily.co.kr/page/view/2026032909255942712
 
 **서울 열린데이터광장 원자료**(모두 팀이 직접 내려받아 분석)
 
