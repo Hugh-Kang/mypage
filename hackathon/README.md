@@ -5,6 +5,7 @@
 - **[FOREIGNER_NIGHT_BARRIERS.md](FOREIGNER_NIGHT_BARRIERS.md)**: 외국인 관광객 야간 장벽 검증(장벽 6가지 판정). 기존 "밤=숙소" 주장 정정: 밤이 "짧고 좁다"(22시 잔존 0.42, 상위 5개 동 집중 51%). 핵심 장벽은 정보·결제, 안전은 대체로 기각
 - **[FOREIGNER_NIGHT_PAINPOINTS.md](FOREIGNER_NIGHT_PAINPOINTS.md)**: 외국인 관광객이 밤에만 겪는(또는 밤에 심해지는) 문제 6가지(낮에도 겪는 4개는 제외 사유와 함께 정리)와 근거, 연결 데이터, MVP 해결 가능성
 - **[prompts/ENCORE_MAP_SOCRATIC_PROMPT.md](prompts/ENCORE_MAP_SOCRATIC_PROMPT.md)**: Encore Map 문제 정의용 소크라틱 질문법 메타프롬프트(역할, 맥락, 진행 방식, 금지 규칙)
+- **[prompts/RUNNER_STORAGE_SOCRATIC_PROMPT.md](prompts/RUNNER_STORAGE_SOCRATIC_PROMPT.md)**: 러너 짐 보관(Run & Dine) 문제 정의용 소크라틱 질문법 메타프롬프트(역할, 맥락, 8단계 진행, 금지 규칙, 정리 형식)
 - **[ENCORE_MAP_EVIDENCE.md](ENCORE_MAP_EVIDENCE.md)**: Encore Map 근거 조사. KSPO돔 공연일 12일과 외국인 야간 급증 일치, 공연 뒤 주변 상권 유입은 10% 미만, 자정 전 숙소 지역으로 분산
 - [ENCORE_MAP_PROBLEM_STATEMENT.md](ENCORE_MAP_PROBLEM_STATEMENT.md): Encore Map 문제 정의 최종 정리(문제 진술, 7가지 항목, 검증 과제, 충돌 지점)
 - [ENCORE_MAP_MEETING_BRIEF.md](ENCORE_MAP_MEETING_BRIEF.md): 팀 미팅용 1장 브리프(한 줄 요약, 배경, 문제 정의, 목적 3, 해결방안 예시 3) · 프롬프트: prompts/MEETING_BRIEF_PROMPT.md
