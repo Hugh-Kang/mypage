@@ -11,6 +11,7 @@
 - [meetings/2026-12-05_천주용_주제논의_정리.md](meetings/2026-12-05_천주용_주제논의_정리.md): 천주용과의 주제 논의 정리(아이디어 5개 구조화, 장단점, 문제 정의)
 - [IDEA_B_LUGGAGE_EVIDENCE.md](IDEA_B_LUGGAGE_EVIDENCE.md): 아이디어 B(가게 짐 보관) 근거 조사(지하철 보관함 vs 저녁 하차, 기존 서비스)
 - [RUN_AND_DINE_PROBLEM.md](RUN_AND_DINE_PROBLEM.md): Run & Dine 문제 정의 고도화와 고리별 근거(러닝 인구, 퇴근 후 러닝, 짐 장벽, 대안 한계, 소비 연결)
+- [meetings/2026-12-05_천주용_통화2_정리.md](meetings/2026-12-05_천주용_통화2_정리.md): 천주용 2차 통화 정리(주제 01 확정, 메인 시나리오 러너, 결정·미결 사항, 고도화 우선순위)
 - **[DATA_BY_TOPIC.md](DATA_BY_TOPIC.md)**: 대회 데이터 탭의 주제별 구분에 따른 데이터셋 분석과 활용안 검증
 - `data_analysis/`: 데이터셋별 분석 리포트 (개요, 품질, 인사이트, 활용 방안)
 
