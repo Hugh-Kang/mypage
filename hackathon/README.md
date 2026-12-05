@@ -6,6 +6,7 @@
 - **[FOREIGNER_NIGHT_PAINPOINTS.md](FOREIGNER_NIGHT_PAINPOINTS.md)**: 외국인 관광객이 밤에만 겪는(또는 밤에 심해지는) 문제 6가지(낮에도 겪는 4개는 제외 사유와 함께 정리)와 근거, 연결 데이터, MVP 해결 가능성
 - **[prompts/ENCORE_MAP_SOCRATIC_PROMPT.md](prompts/ENCORE_MAP_SOCRATIC_PROMPT.md)**: Encore Map 문제 정의용 소크라틱 질문법 메타프롬프트(역할, 맥락, 진행 방식, 금지 규칙)
 - **[ENCORE_MAP_EVIDENCE.md](ENCORE_MAP_EVIDENCE.md)**: Encore Map 근거 조사. KSPO돔 공연일 12일과 외국인 야간 급증 일치, 공연 뒤 주변 상권 유입은 10% 미만, 자정 전 숙소 지역으로 분산
+- [ENCORE_MAP_PROBLEM_STATEMENT.md](ENCORE_MAP_PROBLEM_STATEMENT.md): Encore Map 문제 정의 최종 정리(문제 진술, 7가지 항목, 검증 과제, 충돌 지점)
 - **[DATA_BY_TOPIC.md](DATA_BY_TOPIC.md)**: 대회 데이터 탭의 주제별 구분에 따른 데이터셋 분석과 활용안 검증
 - `data_analysis/`: 데이터셋별 분석 리포트 (개요, 품질, 인사이트, 활용 방안)
 
