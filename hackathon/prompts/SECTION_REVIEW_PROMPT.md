@@ -7,7 +7,7 @@
 
 ## 입력
 - 검토 대상: `proposal/FINAL_PROPOSAL_v3.md` (v2 최종본을 복사해 시작. v2와 공유 링크는 그대로 둔다)
-- 서식 안내문: 예선 기획안 서식 PDF의 장별 ※ 안내 (아래 "서식 요구" 표)
+- 서식 안내문: `proposal/review/FORM_GUIDE.md` (서식 PDF의 장별 ※ 안내와 평가 기준)
 - 근거 자료: `RUN_AND_DINE_PROBLEM.md`, `meetings/2026-12-05_팀합의_정리.md`, `proposal/REVENUE_MODEL.md`, `data_analysis/derived/`, `scripts/`
 - 렌더링: `python3 scripts/render_proposal.py proposal/FINAL_PROPOSAL_v3.md` (PDF에서 실제 줄 수를 센다)
 
