@@ -3,6 +3,7 @@ import pandas as pd, re
 S='/tmp/claude-0/s/973707864860/scratchpad/'
 lk=pd.read_csv(S+'dl/lk/locker_count.csv',encoding='cp949')
 lk['역']=lk.보관함명.str.replace(r'[\d~\s\-,]+$','',regex=True).str.replace(r'\(.*\)','',regex=True).str.strip()
+lk['역']=lk.역.replace({'뚝섬유원지':'자양','충정로B':'충정로'})  # 역명 변경(2025 뚝섬유원지→자양)·표기 차이
 for c in ['소형','중형','대형']: lk[c]=pd.to_numeric(lk[c],errors='coerce').fillna(0)
 lk['칸']=lk.소형+lk.중형+lk.대형
 L=lk.groupby('역').agg(칸=('칸','sum'),대형=('대형','sum'))
