@@ -19,7 +19,9 @@ sn = pd.read_csv('data_analysis/derived/sales_trdar_night_2025.csv', encoding='u
 st = pd.read_csv(STORE, encoding='cp949', dtype={'trdar_cd': str})
 tf = Transformer.from_crs(4326, 5181, always_xy=True)
 codes = set()
-for lat, lon in [(37.5560, 126.9101), (37.5495, 126.9139)]:
+from station_coords import station_coords
+STC = station_coords()  # 공식 좌표(서울시 역사마스터 정보, 기준 B)
+for lat, lon in [STC['망원'], STC['합정']]:
     x, y = tf.transform(lon, lat)
     codes |= set(sn[(np.hypot(sn.XCNTS_VALU - x, sn.YDNTS_VALU - y) < 1000) & (sn.상권_구분_코드_명 == '골목상권')].상권_코드)
 HOF = '호프-간이주점'
