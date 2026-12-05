@@ -4,6 +4,7 @@
 - **[TOPIC_PROPOSAL.md](TOPIC_PROPOSAL.md)**: 데이터 기반 주제 우선순위 제안서 (1순위: 주제 01 "애프터쇼 서울")
 - **[FOREIGNER_NIGHT_BARRIERS.md](FOREIGNER_NIGHT_BARRIERS.md)**: 외국인 관광객 야간 장벽 검증(장벽 6가지 판정). 기존 "밤=숙소" 주장 정정: 밤이 "짧고 좁다"(22시 잔존 0.42, 상위 5개 동 집중 51%). 핵심 장벽은 정보·결제, 안전은 대체로 기각
 - **[FOREIGNER_NIGHT_PAINPOINTS.md](FOREIGNER_NIGHT_PAINPOINTS.md)**: 외국인 관광객이 밤에만 겪는(또는 밤에 심해지는) 문제 6가지(낮에도 겪는 4개는 제외 사유와 함께 정리)와 근거, 연결 데이터, MVP 해결 가능성
+- **[prompts/ENCORE_MAP_SOCRATIC_PROMPT.md](prompts/ENCORE_MAP_SOCRATIC_PROMPT.md)**: Encore Map 문제 정의용 소크라틱 질문법 메타프롬프트(역할, 맥락, 진행 방식, 금지 규칙)
 - **[DATA_BY_TOPIC.md](DATA_BY_TOPIC.md)**: 대회 데이터 탭의 주제별 구분에 따른 데이터셋 분석과 활용안 검증
 - `data_analysis/`: 데이터셋별 분석 리포트 (개요, 품질, 인사이트, 활용 방안)
 
