@@ -14,6 +14,7 @@
 - [RUN_AND_DINE_PROBLEM.md](RUN_AND_DINE_PROBLEM.md): Run & Dine 문제 정의 고도화와 고리별 근거(러닝 인구, 퇴근 후 러닝, 짐 장벽, 대안 한계, 소비 연결)
 - **[RUN_AND_DINE_SOCRATIC_SUMMARY.md](RUN_AND_DINE_SOCRATIC_SUMMARY.md)**: 소크라틱 세션 결과 정리(요약, 주제, 배경, 문제 정의, 8항목, 근거와 출처, 반론과 답, 놓친 것, 바뀐 점)
 - [RUN_AND_DINE_SERVICE_REVIEW.md](RUN_AND_DINE_SERVICE_REVIEW.md): 서비스 검토(전문가 프레임, 의견 갈림, 약한 가정에 대한 Claude 의견과 결론·기준·확인할 데이터)
+- **[proposal/SEC3_problem_policy.md](proposal/SEC3_problem_policy.md)**: 예선 기획안 3장 초안(3-1 문제와 기존 한계 10줄, 3-2 서울시 정책 연계 표, 출처) · 프롬프트: prompts/PROPOSAL_SEC3_PROMPT.md
 - [meetings/2026-12-05_천주용_통화2_정리.md](meetings/2026-12-05_천주용_통화2_정리.md): 천주용 2차 통화 정리(주제 01 확정, 메인 시나리오 러너, 결정·미결 사항, 고도화 우선순위)
 - **[DATA_BY_TOPIC.md](DATA_BY_TOPIC.md)**: 대회 데이터 탭의 주제별 구분에 따른 데이터셋 분석과 활용안 검증
 - `data_analysis/`: 데이터셋별 분석 리포트 (개요, 품질, 인사이트, 활용 방안)
