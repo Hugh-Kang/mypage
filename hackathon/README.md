@@ -17,6 +17,9 @@
 - **[proposal/SEC3_problem_policy.md](proposal/SEC3_problem_policy.md)**: 예선 기획안 3장 초안(3-1 문제와 기존 한계 10줄, 3-2 서울시 정책 연계 표, 출처) · 프롬프트: prompts/PROPOSAL_SEC3_PROMPT.md
 - **[proposal/SEC1_4_5_intro_service_data.md](proposal/SEC1_4_5_intro_service_data.md)**: 한 줄 소개·서비스 요약·대표 이미지(구조도·흐름도 PNG), 4장 서비스 내용(4-1~4-4), 5장 열린데이터 활용 계획 · 프롬프트: prompts/PROPOSAL_SEC1_5_PROMPT.md
 - **[proposal/FULL_PROPOSAL_DRAFT.md](proposal/FULL_PROPOSAL_DRAFT.md)**: 예선 기획안 서식 1~10장 전체 초안(PDF 미리보기 proposal/FULL_PROPOSAL_DRAFT.pdf, A4 6쪽, 11pt 기준 7쪽 · 크루안 확정, 확장 단계 반영) · 프롬프트: prompts/PROPOSAL_FULL_PROMPT.md · 렌더링: scripts/render_proposal.py · 시장 규모: scripts/an_runhub_market.py
+- **[proposal/FINAL_PROPOSAL_v2.md](proposal/FINAL_PROPOSAL_v2.md)**: 최종 기획안 v2(2026-12-05 팀 합의 반영: 러너 일행 2명 이상·1인 가능, 선결제·QR/코드 쿠폰·관리자 가게 등록·메뉴판을 MVP로, 7-2 술집 프랜차이즈, 7-3 관광지·24시간). PDF proposal/FINAL_PROPOSAL_v2.pdf A4 7쪽(11pt도 7쪽), 구조도·흐름도 v2(proposal/img/run_and_dine_diagrams_v2.html, 렌더링 scripts/render_diagrams.py) · 프롬프트: prompts/PROPOSAL_V2_PROMPT.md
+- **[proposal/FINAL_PROPOSAL_v2_share.html](proposal/FINAL_PROPOSAL_v2_share.html)**: 기획안 v2 공유용 단일 HTML(복사 버튼)
+- **[meetings/2026-12-05_팀합의_정리.md](meetings/2026-12-05_팀합의_정리.md)**: 팀 회의 합의 구조화(장별 합의, 확인할 것, v1과 부딪히는 점과 v2 처리)
 - **[proposal/FINAL_PROPOSAL_v1_share.html](proposal/FINAL_PROPOSAL_v1_share.html)**: 최종 기획안 v1 공유용 단일 HTML(이미지 내장, 전체·장별·텍스트 복사 버튼) · 생성: scripts/build_share_html.py
 - **[proposal/FINAL_PROPOSAL_v1.md](proposal/FINAL_PROPOSAL_v1.md)**: 최종 기획안 초안 v1(서식 1~10장, PDF proposal/FINAL_PROPOSAL_v1.pdf A4 7쪽, 11pt 기준 7쪽). 팀 결정안·핵심 기능 3개·CU 현황·최신 펀스테이션 수치 반영, 구조도·흐름도 v1(proposal/img/run_and_dine_diagrams_v1.html) · 렌더링: `python3 scripts/render_proposal.py proposal/FINAL_PROPOSAL_v1.md [--pt 11]`
 - **[proposal/FINAL_PROPOSAL_v1_REVIEW.md](proposal/FINAL_PROPOSAL_v1_REVIEW.md)**: v1 검토 메모(일관성·분량 점검표, 자체 채점, [확인] 목록, v0 대비 바뀐 점)
