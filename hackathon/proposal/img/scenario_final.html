@@ -15,6 +15,7 @@ h1{font-size:27px;font-weight:800;margin-bottom:4px}
 svg{display:block;width:100%;height:150px;margin:2px 0 6px}
 .d{font-size:17px;line-height:1.5;flex:1}
 .d b{color:#c06a00}
+.opt{font-size:16px;font-weight:700;color:#7a8296}
 .who{margin-top:8px;font-size:16px;font-weight:700;border-top:1px dashed #c9cfdc;padding-top:6px;color:#33405e}
 .who span{display:inline-block;border-radius:10px;padding:1px 8px;margin-right:4px;color:#fff;font-size:16px}
 .p{background:#3b6fd8}.s{background:#e08a1e}.r{background:#8a93a8}
@@ -28,7 +29,7 @@ svg{display:block;width:100%;height:150px;margin:2px 0 6px}
 </style></head><body>
 <div class="card" id="scenario">
   <h1>이용 시나리오: 평일 저녁, 망원 한강을 달리는 직장 동료 4명</h1>
-  <div class="sub">맡기고런으로 짐 맡길 가게를 찾는 순간부터, 그 가게에서 먹고 짐을 들고 귀가하기까지</div>
+  <div class="sub">맡기고런으로 짐 맡길 가게를 찾는 순간부터, 짐을 찾고(원하면 그 가게에서 식사) 바로 귀가하기까지</div>
 
   <div class="grid">
     <!-- 1 찾기·예약 -->
@@ -53,7 +54,7 @@ svg{display:block;width:100%;height:150px;margin:2px 0 6px}
         <text x="20" y="84" fill="#1f2a44" stroke="none" font-size="16" font-weight="700">망원</text>
         <path d="M86 74 L108 74" />
       </svg>
-      <div class="d">대표 1명이 "오늘 19:30, 망원" 선택 → 지도에 가게·마감 시간·메뉴판.<br>4명·백팩 4개: 기본 <b>10,000원</b> 선결제, <b>5,000원 쿠폰</b> 생김</div>
+      <div class="d">대표 1명이 "오늘 19:30, 망원" 선택 → 지도에 가게·마감 시간·메뉴판.<br>4명·백팩 4개: 3~4명 요금 <b>10,000원</b> 선결제, <b>5,000원 쿠폰</b> 생김</div>
       <div class="who"><span class="p">러너 휴대폰</span>기능 ① 찾기 · ② 예약·결제</div>
     </div>
     <div class="arr"><svg viewBox="0 0 46 40" style="height:40px;margin:0"><path d="M4 20 H34" stroke="#8a93a8" stroke-width="4"/><path d="M30 10 L42 20 L30 30z" fill="#8a93a8"/></svg></div>
@@ -114,7 +115,7 @@ svg{display:block;width:100%;height:150px;margin:2px 0 6px}
 
     <!-- 4 짐 찾기 + 뒤풀이 -->
     <div class="step shop">
-      <div class="head"><div class="num">4</div><span class="time">21:00</span><div class="t">짐 찾기 + 뒤풀이</div></div>
+      <div class="head"><div class="num">4</div><span class="time">21:00</span><div class="t">짐 찾기 + 뒤풀이 <span class="opt">(선택)</span></div></div>
       <svg viewBox="0 0 340 150" fill="none" stroke="#1f2a44" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
         <path d="M20 92 H220"/>
         <path d="M40 92 L34 140 M200 92 L206 140"/>
@@ -134,7 +135,7 @@ svg{display:block;width:100%;height:150px;margin:2px 0 6px}
         <text x="286" y="108" fill="#c06a00" stroke="none" font-size="16" font-weight="800" text-anchor="middle">-5,000원</text>
         <text x="286" y="130" fill="#55607a" stroke="none" font-size="16" font-weight="700" text-anchor="middle">쿠폰 QR</text>
       </svg>
-      <div class="d">가게로 돌아와 짐을 찾고 식사한다. 계산할 때 <b>쿠폰 QR로 5,000원 할인</b>(맡긴 때부터 10시간)</div>
+      <div class="d">가게로 돌아와 짐을 찾는다. 원하면 그 자리에서 식사하고 <b>쿠폰 QR로 5,000원 할인</b>(맡긴 때부터 10시간)</div>
       <div class="who"><span class="p">러너 휴대폰</span><span class="s">가게</span>기능 ③ 쿠폰</div>
     </div>
     <div class="arr"><svg viewBox="0 0 46 40" style="height:40px;margin:0"><path d="M4 20 H34" stroke="#8a93a8" stroke-width="4"/><path d="M30 10 L42 20 L30 30z" fill="#8a93a8"/></svg></div>
@@ -168,7 +169,7 @@ svg{display:block;width:100%;height:150px;margin:2px 0 6px}
       <div class="fx">
         <span class="k" style="color:#3b6fd8">■</span><span>러너 휴대폰 화면(맡기고런 웹앱)</span>
         <span class="k" style="color:#e08a1e">■</span><span>골목 가게에서 일어나는 일</span>
-        <span class="k">₩</span><span>요금은 인원·짐 양에 따라 차등, 기본 10,000원·쿠폰 5,000원은 예시</span>
+        <span class="k">₩</span><span>요금은 인원별 4단계(1~2명 1인 3,000원 ~ 10~15명 30,000원), 10,000원·쿠폰 5,000원은 3~4명 예시</span>
       </div>
     </div>
   </div>
