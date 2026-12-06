@@ -35,3 +35,18 @@ print(f"[SOM] {SHOPS}곳 × 주 {WK}건 × {WEEKS}주 = {som_cnt:,}건 × {FEE:,
 print(f"  플랫폼 몫 5,000원 기준 이용료 {som_cnt * 5000 / 1e4:,.0f}만 원")
 pilot = 10 * WK * 6
 print(f"  시범(10곳 × 주 {WK}건 × 6주) = {pilot}건")
+
+# ── 2026-12-06 요금 변경 반영(인원별 이용료 + 쿠폰 5,000원, 팀 최종본) ──
+# 인원별 이용료(예시): 1~4명 1명당 2,000원, 5~9명 10,000원, 10~15명 20,000원 + 쿠폰 5,000원
+def pay(n):
+    fee = 2000 * n if n <= 4 else (10000 if n <= 9 else 20000)
+    return fee, fee + 5000
+fee4, pay4 = pay(PARTY)
+print(f"\n[새 요금] 4명 일행: 이용료 {fee4:,}원 + 쿠폰 5,000원 = 결제 {pay4:,}원")
+for t in (10, 5):
+    c = runners / PARTY * t
+    print(f"[SAM] 연 {t}회: {c / 1e4:.0f}만 건 × {pay4:,}원 = {c * pay4 / 1e8:.0f}억 원")
+AVG_PAY, AVG_FEE, COMMISSION = 13_800, 8_800, 2_000  # 8장 인원 구성 평균(팀 최종본), 수수료는 쿠폰 쓴 손님 1인당 1,000원 × 평균 2명
+print(f"[SOM] {som_cnt:,}건 × 평균 결제 {AVG_PAY:,}원 = {som_cnt * AVG_PAY / 1e8:.2f}억 원")
+print(f"  플랫폼: 이용료 {som_cnt * AVG_FEE / 1e8:.2f}억 + 수수료 {som_cnt * COMMISSION / 1e4:,.0f}만 = {som_cnt * (AVG_FEE + COMMISSION) / 1e8:.2f}억 원")
+print(f"[국내 비교] 지하철 보관함 117만 건 × 2,200~4,400원 = {USE_2019 * 2200 / 1e8:.1f}억~{USE_2019 * 4400 / 1e8:.1f}억 원(팀 추정)")
