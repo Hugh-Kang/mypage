@@ -78,9 +78,9 @@ def new_para_after(anchor_el, template_p, text, bold=False, size=None):
     return np
 
 
-def picture_para_after(anchor_el, template_p, png):
+def picture_para_after(anchor_el, template_p, png, width=W):
     np = new_para_after(anchor_el, template_p, "")
-    np.runs[0].add_picture(png, width=W)
+    np.runs[0].add_picture(png, width=width)
     return np
 
 
@@ -130,7 +130,7 @@ clear_highlight(p)
 img_p = d.paragraphs[[x._p for x in d.paragraphs].index(p._p) + 1]
 for dr in img_p._p.findall('.//{http://schemas.openxmlformats.org/wordprocessingml/2006/main}drawing'):
     dr.getparent().remove(dr)
-img_p.add_run().add_picture(spec["structure_png"], width=W)
+img_p.add_run().add_picture(spec["structure_png"], width=Inches(spec.get("structure_width_in", 6.27)))
 
 # 2) 4-2 시나리오 그림
 h = find_para("4-2.")
@@ -139,7 +139,7 @@ idx = [x._p for x in d.paragraphs].index(h._p)
 steps = [q for q in d.paragraphs[idx + 1: idx + 6]]
 assert steps[0].text.strip().startswith("[찾기") and steps[-1].text.strip().startswith("[귀가"), "4-2 steps moved"
 anchor = h._p
-pic = picture_para_after(anchor, normal_tpl, spec["scenario_png"])
+pic = picture_para_after(anchor, normal_tpl, spec["scenario_png"], Inches(spec.get("scenario_width_in", 6.27)))
 anchor = pic._p
 for line in spec.get("scenario_caption", []):
     anchor = new_para_after(anchor, normal_tpl, line, size=9)._p
@@ -160,6 +160,17 @@ ncol = len(spec["market_table"][0])
 if ncol != len(new_tbl.columns):
     raise SystemExit("market table needs %d columns" % len(new_tbl.columns))
 fill_table(new_tbl, spec["market_table"])
+if spec.get("market_col_pct"):
+    from docx.oxml.ns import qn
+    total = sum(int(g.get(qn("w:w"))) for g in new_tbl_el.find(qn("w:tblGrid")).findall(qn("w:gridCol")))
+    ws = [int(total * x / 100) for x in spec["market_col_pct"]]
+    for g, w in zip(new_tbl_el.find(qn("w:tblGrid")).findall(qn("w:gridCol")), ws):
+        g.set(qn("w:w"), str(w))
+    for tr in new_tbl_el.findall(qn("w:tr")):
+        for tc, w in zip(tr.findall(qn("w:tc")), ws):
+            tcw = tc.find(qn("w:tcPr")).find(qn("w:tcW"))
+            if tcw is not None:
+                tcw.set(qn("w:w"), str(w)); tcw.set(qn("w:type"), "dxa")
 anchor = new_tbl_el
 for line in spec.get("market_notes", []):
     anchor = new_para_after(anchor, normal_tpl, line, size=9)._p
@@ -176,6 +187,45 @@ for r in pilot.rows:
     k = r.cells[0].text.strip()
     if k in spec.get("pilot_rows", {}):
         set_cell(r.cells[1], spec["pilot_rows"][k])
+
+# 그 밖의 문구 교체(문단·표 칸 모두에서 정확히 1번 나와야 한다)
+def all_paragraphs():
+    yield from d.paragraphs
+    for t in d.tables:
+        for row in t.rows:
+            for c in row.cells:
+                yield from c.paragraphs
+for old, new in spec.get("replace_text", []):
+    hits = [p for p in all_paragraphs() if old in p.text]
+    hits = list({id(p._p): p for p in hits}.values())
+    if len(hits) != 1:
+        raise SystemExit(f"replace_text hits {len(hits)}: {old}")
+    p = hits[0]
+    done = False
+    for r in p.runs:
+        if old in r.text:
+            r.text = r.text.replace(old, new); done = True; break
+    if not done:  # 여러 run에 걸쳐 있으면 문단 전체를 다시 쓴다
+        set_text(p, p.text.replace(old, new))
+
+# 5장: 실시간 도시데이터는 파일이 아니라 Open API
+if spec.get("realtime_api_fix"):
+    for t in d.tables:
+        if t.rows[0].cells[0].text.strip() == "데이터명":
+            for row in t.rows:
+                if "실시간" in row.cells[0].text:
+                    set_cell(row.cells[2], "Open API")
+
+# 빈 문단 정리(내용 없는 빈 줄·빈 제목만, 그림이 든 문단은 그대로)
+if spec.get("drop_empty_paragraphs"):
+    from docx.oxml.ns import qn
+    for p in list(d.paragraphs):
+        if p.text.strip() == "" and not p._p.findall('.//' + qn('w:drawing')) and not p._p.findall('.//' + qn('w:sectPr')):
+            p._p.getparent().remove(p._p)
+
+# 제목이 그림·표와 떨어지지 않게
+for prefix in ("4-2.", "시장 규모"):
+    find_para(prefix).paragraph_format.keep_with_next = True
 
 # 남은 강조 표시 제거
 for p in d.paragraphs:
