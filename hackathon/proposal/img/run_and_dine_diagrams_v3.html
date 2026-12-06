@@ -36,36 +36,50 @@ h1{font-size:30px;font-weight:800;margin-bottom:4px}
 .step.run{border-color:#3b6fd8;background:#f1f6ff}
 .tl{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:14px;font-size:14.5px;color:#55607a;text-align:center}
 .bar{height:10px;border-radius:5px;margin-top:6px}
+
+/* v3: 구조도는 A4 본문 폭(180mm)에 넣어도 글씨가 7pt 이상이 되게 폭 1200px, 본문 18px 이상 */
+#structure{width:1200px;padding:24px 26px}
+#structure h1{font-size:32px}
+#structure .sub{font-size:21px;color:#33405e;margin-bottom:18px}
+#structure .row{grid-template-columns:250px 1fr 250px 1fr 250px}
+#structure .actor{min-height:170px;padding:16px 14px}
+#structure .actor .t{font-size:25px}
+#structure .actor .d{font-size:19px;line-height:1.5}
+#structure .arr{padding:0 8px}
+#structure .arr .lab{font-size:17px;line-height:1.35;color:#1f2a44;white-space:nowrap}
+#structure .direct{margin:18px 0 0;width:auto;font-size:20px;padding:12px 14px}
+#structure .bottom{gap:16px;margin-top:16px}
+#structure .box{font-size:19px;line-height:1.5;padding:14px 18px}
+#structure .box .t{font-size:21px}
+#structure .note{font-size:16px;color:#55607a;margin-top:10px}
 </style></head><body>
 
 <div class="card" id="structure">
-  <h1>Run &amp; Dine 서비스 구조도</h1>
-  <div class="sub">러너의 짐 거점을 역 보관함에서 골목 가게로 옮겨, 짐을 찾으러 온 그 가게에서 저녁 소비가 일어나게 한다</div>
+  <h1>맡기고런 서비스 구조도</h1>
+  <div class="sub">러너의 짐 거점을 역 보관함에서 골목 가게로 옮겨, 짐 찾은 그 가게에서 저녁 소비가 일어나게 한다</div>
   <div class="row">
-    <div class="actor crew"><div class="t">러너 일행 (대표 1명)</div><div class="d">퇴근 후 2~4명·크루, 1인도 가능<br>노트북 가방·갈아입을 옷<br>19시 맡김 → 21시 짐 찾기(뒤풀이는 선택)</div></div>
+    <div class="actor crew"><div class="t">러너 일행</div><div class="d">퇴근 후 2명 이상<br>(1인도 가능)<br>노트북 가방·옷</div></div>
     <div class="arr">
-      <div class="a r"><div class="line"></div></div><div class="lab">날짜·시간으로 짐 보관만 예약<br>선결제 1건 10,000원(예시)</div>
-      <div class="a l"><div class="line"></div></div><div class="lab">마감 시간·메뉴판·역 보관함<br>5,000원 당일 쿠폰(선택 사용, QR·코드)</div>
+      <div class="a r"><div class="line"></div></div><div class="lab">짐 보관만 예약<br>1만 원부터 선결제(예시)</div>
+      <div class="a l"><div class="line"></div></div><div class="lab">가게 지도·메뉴판<br>쿠폰 5천 원부터(선택)</div>
     </div>
-    <div class="actor plat"><div class="t">Run &amp; Dine 예약 웹앱</div><div class="d">골목 분산 가게 찾기(지도)<br>예약·선결제·쿠폰·노쇼 관리<br>이용료 5,000원 · 관리자 가게 등록</div></div>
+    <div class="actor plat"><div class="t">맡기고런 웹앱</div><div class="d">골목 가게 지도<br>예약·선결제·쿠폰<br>이용료 5천 원부터</div></div>
     <div class="arr">
-      <div class="a r"><div class="line"></div></div><div class="lab">오늘 예약·맡김 알림<br>보관 몫 5,000원 정산</div>
-      <div class="a l"><div class="line"></div></div><div class="lab">참여 요청 → 운영팀이 등록<br>(마감 시간·짐 받는 시간·메뉴판)</div>
+      <div class="a r"><div class="line"></div></div><div class="lab">오늘 예약 알림<br>보관 몫 5천 원부터</div>
+      <div class="a l"><div class="line"></div></div><div class="lab">참여 요청<br>운영팀이 등록</div>
     </div>
-    <div class="actor shop"><div class="t">골목 호프·주점·식당</div><div class="d">가게 창고 = 런베이스<br>원하면 10시간 안에 쿠폰 사용<br>21시 이후 뒤풀이 손님</div></div>
+    <div class="actor shop"><div class="t">골목 가게</div><div class="d">호프·주점·식당<br>한가한 19시에 짐 받고<br>21~24시 손님</div></div>
   </div>
-  <div class="direct">현장 &nbsp;|&nbsp; <b>19:30</b> 가게 창고에 짐을 맡김 &nbsp;→&nbsp; <b>19:40</b> 1~2시간 러닝 &nbsp;→&nbsp; <b>21:00</b> 짐 찾고 원하면 5,000원 쿠폰으로 <b>그 가게에서 먹고 마심</b> &nbsp;→&nbsp; 바로 귀가</div>
+  <div class="direct">현장 &nbsp;|&nbsp; <b>19:30</b> 가게에 짐 맡김 → <b>19:40</b> 1~2시간 러닝 → <b>21:00</b> 짐 찾고, 원하면 쿠폰으로 <b>그 가게에서 먹고 마심</b> → 바로 귀가</div>
   <div class="bottom">
-    <div class="box data"><div class="t">서울 열린데이터 → 지역·가게 선정, 시간 설계</div>
-      지하철 시간대별 하차 × 역 보관함 칸 수·위치<br>
-      골목상권 점포 수 + 상권 위치<br>
-      업종별 시간대 매출 · 펀스테이션 이용 현황</div>
-    <div class="box out"><div class="t">성과 → 서울시·상인회</div>
-      이용 러너 수·뒤풀이 전환율·재예약률·매출(가게+이용료)<br>
-      시범 권역: 마포구 망원·합정 골목상권 17곳, 호프 148곳<br>
-      21~24시 호프 연매출 65.3억 원(2025)을 기준선으로 비교</div>
+    <div class="box data"><div class="t">서울 열린데이터 → 지역·가게 고르기</div>
+      지하철 시간대별 하차 · 역 보관함 칸 수<br>
+      골목상권 점포 · 업종별 시간대 매출</div>
+    <div class="box out"><div class="t">성과 측정 → 서울시·상인회</div>
+      이용 러너 · 쿠폰 사용률 · 재예약률 · 매출<br>
+      기준선: 망원·합정 골목 호프 21~24시 연 65.3억 원</div>
   </div>
-  <div class="note">수치: 서울시 상권분석서비스 추정매출·점포(2025), 망원·합정역 1km 안 골목상권 팀 자체 분석. 예약비·쿠폰 금액은 팀 예시값.</div>
+  <div class="note">수치: 서울시 상권분석서비스 2025년 추정매출(망원·합정역 1km 안 골목상권 17곳, 팀 계산). 예약비·쿠폰 금액은 예시.</div>
 </div>
 
 <div class="card" id="flow">

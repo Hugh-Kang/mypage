@@ -1,26 +1,32 @@
 # Run & Dine: 러닝 코스 접근 역별 "골목상권 확장 초기 장소" 후보 지표
 # 저녁 17~20시 하차·보관함(OA-12921, OA-22490: locker_vs_evening_alight.csv), 1km 안 골목상권 외식 점포·프랜차이즈 비율(OA-15577),
-# 골목상권 21~24시 매출 비중(OA-15572 기반 sales_trdar_night_2025.csv). 역 좌표는 지도 근사값(WGS84), 같은 이름 상권 중심점으로 검증.
+# 골목상권 21~24시 매출 비중(OA-15572 기반 sales_trdar_night_2025.csv). 역 좌표는 서울시 역사마스터 정보(OA-21232, 기준 B, scripts/station_coords.py).
+# 실행: hackathon/ 에서 `SALES_CSV=... STORE_CSV=... python3 scripts/an_runhub_candidates.py` (SALES_CSV는 쓰지 않지만 다른 스크립트와 같게 받는다)
 import pandas as pd, glob, numpy as np
 from pyproj import Transformer
-S = '/tmp/claude-0/s/973707864860/scratchpad/'
-C = {  # 역: (위도, 경도, 러닝 코스, 검증 상권명)
-    '여의나루': (37.5271, 126.9326, '한강 여의도', '여의도역(여의도)'),
-    '망원': (37.5560, 126.9101, '한강 망원', '망원역'),
-    '합정': (37.5495, 126.9139, '한강 양화·합정', '합정역'),
-    '당산': (37.5349, 126.9025, '한강 양화·당산', '당산역'),
-    '자양': (37.5315, 127.0667, '한강 뚝섬', '뚝섬유원지역 1번'),
-    '서울숲': (37.5444, 127.0446, '서울숲·중랑천', '서울숲역'),
-    '잠원': (37.5129, 127.0112, '한강 잠원', '잠원역'),
-    '이촌': (37.5222, 126.9741, '한강 이촌', '이촌종합시장'),
-    '광나루': (37.5453, 127.1035, '한강 광나루', '광나루역 1번'),
-    '경복궁': (37.5759, 126.9735, '경복궁·청계천(고궁런)', '서촌(경복궁역)'),
-    '매봉': (37.4869, 127.0467, '양재천', '매봉역'),
-    '신림': (37.4842, 126.9297, '도림천', '신림역(신림)'),
+import os, sys
+SALES, STORE = os.environ.get('SALES_CSV'), os.environ.get('STORE_CSV')
+if not (SALES and STORE):
+    sys.exit('SALES_CSV, STORE_CSV 환경변수로 원자료 경로를 지정한다(OA-15572·OA-15577 2025년 CSV, cp949)')
+from station_coords import station_coords
+STC = station_coords()  # 공식 좌표(서울시 역사마스터 정보, 기준 B)
+C = {  # 역: (위도, 경도, 러닝 코스, 검증 상권명). 좌표는 공식 좌표
+    '여의나루': (*STC['여의나루'], '한강 여의도', '여의도역(여의도)'),
+    '망원': (*STC['망원'], '한강 망원', '망원역'),
+    '합정': (*STC['합정'], '한강 양화·합정', '합정역'),
+    '당산': (*STC['당산'], '한강 양화·당산', '당산역'),
+    '자양': (*STC['자양'], '한강 뚝섬', '뚝섬유원지역 1번'),
+    '서울숲': (*STC['서울숲'], '서울숲·중랑천', '서울숲역'),
+    '잠원': (*STC['잠원'], '한강 잠원', '잠원역'),
+    '이촌': (*STC['이촌'], '한강 이촌', '이촌종합시장'),
+    '광나루': (*STC['광나루'], '한강 광나루', '광나루역 1번'),
+    '경복궁': (*STC['경복궁'], '경복궁·청계천(고궁런)', '서촌(경복궁역)'),
+    '매봉': (*STC['매봉'], '양재천', '매봉역'),
+    '신림': (*STC['신림'], '도림천', '신림역(신림)'),
 }
 FOOD = ['호프-간이주점', '한식음식점', '분식전문점', '치킨전문점', '양식음식점', '일식음식점', '중식음식점']
 sn = pd.read_csv('data_analysis/derived/sales_trdar_night_2025.csv', encoding='utf-8-sig', dtype={'상권_코드': str})
-st = pd.read_csv(glob.glob(S + 'dl/st/*.csv')[0], encoding='cp949', dtype={'trdar_cd': str})
+st = pd.read_csv(STORE, encoding='cp949', dtype={'trdar_cd': str})
 q = st.stdr_yyqu_cd.nunique()
 f = st[st.svc_induty_cd_nm.isin(FOOD)].groupby('trdar_cd')[['stor_co', 'frc_stor_co']].sum() / q
 d = sn.merge(f, left_on='상권_코드', right_index=True, how='left')
